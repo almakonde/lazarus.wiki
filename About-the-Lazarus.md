@@ -7,3 +7,4 @@ The Lazarus is the project that aims to provide cloud based web platform for the
 5) save and send the results of the work (.stl files),
 6) discussion board as forum,
 7) portal for the related topics research articles' search.
+![](https://drive.google.com/file/d/1PFwre5omGmKk7vW4zUwFBiwxWlCZAgdC/view?usp=sharing)
