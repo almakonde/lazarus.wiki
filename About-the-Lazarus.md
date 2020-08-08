@@ -1,4 +1,5 @@
 The Lazarus is the project that aims to provide cloud based web platform for the purposes of medical imaging and visualization. The product consists of the following features:
+
 0) profile for the users (authorization + authentication),
 1) upload DICOM raw dataset (files),
 2) set the features for the visualizing process,
